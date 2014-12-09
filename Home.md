@@ -1,13 +1,13 @@
-### `obj` spec
+### 1. `obj` spec
 
 - [Official](http://www.martinreddy.net/gfx/3d/OBJ.spec)
 - [Wikipedia](https://en.wikipedia.org/wiki/Wavefront_.obj_file)
 
-### `mtl` spec
+### 2. `mtl` spec
 
 - [.mtl spec](http://www.fileformat.info/format/material)
 
-### Another obj parsers
+### 3. Another obj parsers
 
 - [PistonDevelopers/wavefront_obj](//github.com/PistonDevelopers/wavefront_obj)
 - [csherratt/obj]                 (//github.com/csherratt/obj)
