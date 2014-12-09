@@ -7,6 +7,7 @@
 #### `obj` Sample
 
 - http://people.sc.fsu.edu/~jburkardt/data/obj/obj.html
+- http://graphics.cs.williams.edu/data/meshes.xml
 
 #### `mtl` Spec
 
