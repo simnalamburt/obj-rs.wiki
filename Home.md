@@ -15,7 +15,9 @@
 - [Wikipedia](https://en.wikipedia.org/wiki/Wavefront_.obj_file#Material_template_library)
 - [FileFormat](http://www.fileformat.info/format/material)
 
-#### obj/mtl parsers
+--------
+
+#### Another `obj` parsers
 
 - [PistonDevelopers/wavefront_obj](//github.com/PistonDevelopers/wavefront_obj)
 - [csherratt/obj](//github.com/csherratt/obj)
