@@ -12,7 +12,7 @@
 
 #### Another obj parsers
 
-https://github.com/PistonDevelopers/wavefront_obj
+http://github.com/PistonDevelopers/wavefront_obj
 
 - [PistonDevelopers/wavefront_obj](//github.com/PistonDevelopers/wavefront_obj)
 - [csherratt/obj](//github.com/csherratt/obj)
