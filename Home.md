@@ -1,9 +1,9 @@
-### `.obj` Spec
+### `obj` spec
 
 - [Official](http://www.martinreddy.net/gfx/3d/OBJ.spec)
 - [Wikipedia](https://en.wikipedia.org/wiki/Wavefront_.obj_file)
 
-### `.mtl` Spec
+### `mtl` spec
 
 - [.mtl spec](http://www.fileformat.info/format/material)
 
