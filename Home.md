@@ -4,11 +4,6 @@
 - [Wikipedia](https://en.wikipedia.org/wiki/Wavefront_.obj_file#File_format)
 - [FileFormat](http://www.fileformat.info/format/wavefrontobj/egff.htm)
 
-#### `obj` Sample
-
-- http://people.sc.fsu.edu/~jburkardt/data/obj/obj.html
-- http://graphics.cs.williams.edu/data/meshes.xml
-
 #### `mtl` Spec
 
 - [Official](http://paulbourke.net/dataformats/mtl)
@@ -16,6 +11,11 @@
 - [FileFormat](http://www.fileformat.info/format/material)
 
 --------
+
+#### `obj` Sample
+
+- http://people.sc.fsu.edu/~jburkardt/data/obj/obj.html
+- http://graphics.cs.williams.edu/data/meshes.xml
 
 #### Another `obj` parsers
 
