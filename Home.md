@@ -1,14 +1,19 @@
-### 1. `obj` spec
+#### `obj` spec
 
 - [Official](http://www.martinreddy.net/gfx/3d/OBJ.spec)
-- [Wikipedia](https://en.wikipedia.org/wiki/Wavefront_.obj_file)
+- [Wikipedia](https://en.wikipedia.org/wiki/Wavefront_.obj_file#File_format)
+- [FileFormat](http://www.fileformat.info/format/wavefrontobj/egff.htm)
 
-### 2. `mtl` spec
+#### `mtl` spec
 
-- [.mtl spec](http://www.fileformat.info/format/material)
+- [Official](http://paulbourke.net/dataformats/mtl)
+- [Wikipedia](https://en.wikipedia.org/wiki/Wavefront_.obj_file#Material_template_library)
+- [FileFormat](http://www.fileformat.info/format/material)
 
-### 3. Another obj parsers
+#### Another obj parsers
+
+//github.com/PistonDevelopers/wavefront_obj
 
 - [PistonDevelopers/wavefront_obj](//github.com/PistonDevelopers/wavefront_obj)
-- [csherratt/obj]                 (//github.com/csherratt/obj)
-- [syoyo/tinyobjloader]           (//github.com/syoyo/tinyobjloader)
+- [csherratt/obj](//github.com/csherratt/obj)
+- [syoyo/tinyobjloader](//github.com/syoyo/tinyobjloader)
