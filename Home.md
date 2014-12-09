@@ -1,0 +1,5 @@
+- [.obj spec](http://www.martinreddy.net/gfx/3d/OBJ.spec)
+- [.mtl spec](http://www.fileformat.info/format/material)
+- [PistonDevelopers/wavefront_obj](//github.com/PistonDevelopers/wavefront_obj)
+- [csherratt/obj]                 (//github.com/csherratt/obj)
+- [syoyo/tinyobjloader]           (//github.com/syoyo/tinyobjloader)
