@@ -10,7 +10,7 @@ Development documents
 
 #### `mtl` Spec
 
-- [Official](http://paulbourke.net/dataformats/mtl)
+- [Official](https://simnalamburt.github.io/obj-rs/spec/mtl.html)
 - [Wikipedia](https://en.wikipedia.org/wiki/Wavefront_.obj_file#Material_template_library)
 - [FileFormat](http://www.fileformat.info/format/material)
 
