@@ -3,8 +3,8 @@ Development documents
 
 #### `obj` Spec
 
-- [Official](https://github.com/simnalamburt/obj-rs/blob/gh-pages/spec/obj_spec.txt)
-- [Official (pdf)](https://github.com/simnalamburt/obj-rs/blob/gh-pages/spec/obj_spec.pdf)
+- [Official](https://github.com/simnalamburt/obj-rs/blob/gh-pages/spec/obj.txt)
+- [Official (pdf)](https://github.com/simnalamburt/obj-rs/blob/gh-pages/spec/obj.pdf)
 - [Wikipedia](https://en.wikipedia.org/wiki/Wavefront_.obj_file#File_format)
 - [FileFormat](http://www.fileformat.info/format/wavefrontobj/egff.htm)
 
