@@ -10,7 +10,8 @@ Development documents
 
 #### `mtl` Spec
 
-- [Official](https://simnalamburt.github.io/obj-rs/spec/mtl.html)
+- [Official](https://github.com/simnalamburt/obj-rs/blob/gh-pages/spec/mtl.txt)
+- [Official (html)](https://simnalamburt.github.io/obj-rs/spec/mtl.html)
 - [Wikipedia](https://en.wikipedia.org/wiki/Wavefront_.obj_file#Material_template_library)
 - [FileFormat](http://www.fileformat.info/format/material)
 
