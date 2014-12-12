@@ -3,14 +3,14 @@ Development documents
 
 #### `obj` Spec
 
-- [Official](https://github.com/simnalamburt/obj-rs/blob/gh-pages/spec/obj.txt)
-- [Official (pdf)](https://github.com/simnalamburt/obj-rs/blob/gh-pages/spec/obj.pdf)
+- [Official](https://github.com/simnalamburt/obj-rs/blob/spec/obj.txt)
+- [Official (pdf)](https://github.com/simnalamburt/obj-rs/blob/spec/obj.pdf)
 - [Wikipedia](https://en.wikipedia.org/wiki/Wavefront_.obj_file#File_format)
 - [FileFormat](http://www.fileformat.info/format/wavefrontobj/egff.htm)
 
 #### `mtl` Spec
 
-- [Official](https://github.com/simnalamburt/obj-rs/blob/gh-pages/spec/mtl.txt)
+- [Official](https://github.com/simnalamburt/obj-rs/blob/spec/mtl.txt)
 - [Official (html)](http://paulbourke.net/dataformats/mtl)
 - [Wikipedia](https://en.wikipedia.org/wiki/Wavefront_.obj_file#Material_template_library)
 - [FileFormat](http://www.fileformat.info/format/material)
