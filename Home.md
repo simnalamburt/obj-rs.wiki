@@ -3,15 +3,14 @@ Development documents
 
 #### `obj` Spec
 
-- [Official](https://github.com/simnalamburt/obj-rs/blob/spec/obj.txt)
-- [Official (pdf)](https://github.com/simnalamburt/obj-rs/blob/spec/obj.pdf)
+- [Official](http://www.martinreddy.net/gfx/3d/OBJ.spec)
+- [Official (pdf)](http://www.kuroyumes-developmentzone.com/poserfilespec/obj_spec.pdf)
 - [Wikipedia](https://en.wikipedia.org/wiki/Wavefront_.obj_file#File_format)
 - [FileFormat](http://www.fileformat.info/format/wavefrontobj/egff.htm)
 
 #### `mtl` Spec
 
-- [Official](https://github.com/simnalamburt/obj-rs/blob/spec/mtl.txt)
-- [Official (html)](http://paulbourke.net/dataformats/mtl)
+- [Official](http://paulbourke.net/dataformats/mtl)
 - [Wikipedia](https://en.wikipedia.org/wiki/Wavefront_.obj_file#Material_template_library)
 - [FileFormat](http://www.fileformat.info/format/material)
 
@@ -24,6 +23,14 @@ Development documents
 
 #### Another `obj` parsers
 
-- [PistonDevelopers/wavefront_obj](//github.com/PistonDevelopers/wavefront_obj)
-- [csherratt/obj](//github.com/csherratt/obj)
-- [syoyo/tinyobjloader](//github.com/syoyo/tinyobjloader)
+1.  [PistonDevelopers/wavefront_obj](//github.com/PistonDevelopers/wavefront_obj)
+
+    Supports subset of `obj` spec
+
+1.  [csherratt/obj](//github.com/csherratt/obj)
+
+    Supports subset of `obj` spec, lacks of documentations
+
+1.  [syoyo/tinyobjloader](//github.com/syoyo/tinyobjloader)
+
+    C++
