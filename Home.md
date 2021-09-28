@@ -4,7 +4,6 @@ Development documents
 #### `obj` Spec
 
 - [Official](http://www.martinreddy.net/gfx/3d/OBJ.spec)
-- [Official (pdf)](http://www.kuroyumes-developmentzone.com/poserfilespec/obj_spec.pdf)
 - [Wikipedia](https://en.wikipedia.org/wiki/Wavefront_.obj_file#File_format)
 - [FileFormat](http://www.fileformat.info/format/wavefrontobj/egff.htm)
 
